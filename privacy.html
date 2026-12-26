@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Anong Sagot?</title>
+  <meta name="description" content="Privacy Policy for Anong Sagot? — an offline-first Filipino bugtong and Pinoy trivia puzzle game." />
+  <link rel="icon" type="image/png" href="assets/app_icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Anong Sagot Home">
+        <img src="assets/app_icon.png" alt="Anong Sagot app icon" class="brand-icon" />
+        <span>Anong Sagot?</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html#screenshots">Screenshots</a></li>
+          <li><a href="index.html#categories">Categories</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="privacy.html" class="active">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Banig Light and Gabi Dark theme">
+          🌙 <span>Gabi</span>
+        </button>
+        <a href="index.html#download" class="btn btn-primary">Download Free</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero banig-bg">
+      <div class="container">
+        <div class="eyebrow">🔒 Privacy-First &amp; Offline-First</div>
+        <h1>Privacy Policy</h1>
+        <div class="legal-meta">
+          <span><strong>App:</strong> Anong Sagot? (<code>com.anongsagot.app</code>)</span>
+          <span><strong>Effective Date:</strong> December 26, 2026</span>
+          <span><strong>Last Updated:</strong> December 26, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="legal-toc" aria-label="Table of contents">
+        <h4>On This Page</h4>
+        <ul>
+          <li><a href="#overview">1. Overview</a></li>
+          <li><a href="#local-storage">2. Local Device Storage</a></li>
+          <li><a href="#third-party">3. Third-Party Services</a></li>
+          <li><a href="#sharing">4. Viral Sharing &amp; Permissions</a></li>
+          <li><a href="#children">5. Children’s Privacy</a></li>
+          <li><a href="#retention">6. Data Retention &amp; Deletion</a></li>
+          <li><a href="#changes">7. Changes to This Policy</a></li>
+          <li><a href="#contact">8. Contact Us</a></li>
+        </ul>
+      </aside>
+
+      <article class="legal-content">
+        <div class="legal-summary-grid">
+          <div class="legal-summary-card">
+            <strong>🚫 No Account Needed</strong>
+            <span>We never ask for your name, email, phone number, or social login to play.</span>
+          </div>
+          <div class="legal-summary-card">
+            <strong>📱 100% Local Progress</strong>
+            <span>Your coins, streaks, and solved levels stay locally on your device.</span>
+          </div>
+          <div class="legal-summary-card">
+            <strong>🛡️ Minimal SDKs Only</strong>
+            <span>Google AdMob (ads) &amp; RevenueCat (optional IAP validation) when online.</span>
+          </div>
+        </div>
+
+        <h2 id="overview">1. Overview</h2>
+        <p>
+          <em>Anong Sagot?</em> (“the App”) is a Filipino word-guessing, riddle (<em>bugtong</em>), and trivia game built with an <strong>offline-first</strong> design. We respect your privacy and collect the minimum data required to deliver ads and process optional in-app purchases.
+        </p>
+        <p>
+          You do <strong>not</strong> need to create an account, sign in, or provide your name, email address, or phone number to play <em>Anong Sagot?</em>.
+        </p>
+
+        <h2 id="local-storage">2. Information Stored Locally on Your Device</h2>
+        <p>
+          All gameplay progress and preferences are stored <strong>100% locally</strong> on your device using platform local storage (<code>SharedPreferences</code>):
+        </p>
+        <ul>
+          <li>Coin balance and Talino Score</li>
+          <li>Category stage/level progress and solved question IDs</li>
+          <li>Daily Challenge (<em>Hamon ng Araw</em>) completion dates and streak counts</li>
+          <li>App preferences (Sound Effects, Haptic Feedback, Light/Dark theme, and default English clue preference)</li>
+          <li>Local Pro unlock status (<code>pro</code> entitlement flag)</li>
+        </ul>
+        <p>
+          We do <strong>not</strong> operate a game backend server and do <strong>not</strong> transmit or upload your gameplay progress to our servers.
+        </p>
+
+        <h2 id="third-party">3. Third-Party Services</h2>
+        <p>
+          To keep <em>Anong Sagot?</em> free to play and to support optional in-app purchases, the App integrates the following third-party SDKs when your device is connected to the internet:
+        </p>
+
+        <h3>3.1 Google AdMob (Advertising)</h3>
+        <p>
+          We use <strong>Google AdMob</strong> (provided by Google LLC) to serve optional Rewarded Video Ads, capped Interstitial Ads between levels, and optional Banner Ads. Non-rewarded ads are permanently disabled if you purchase the <strong>Pro No-Ads Bundle</strong>.
+        </p>
+        <p>
+          When your device is online, Google AdMob may automatically collect and process certain device and usage information, including:
+        </p>
+        <ul>
+          <li>Advertising identifiers (such as Google Advertising ID on Android or IDFA on iOS, subject to your consent)</li>
+          <li>IP address (used for approximate location, fraud prevention, and ad serving)</li>
+          <li>Device model, operating system version, language, and app interaction/ad performance diagnostics</li>
+        </ul>
+        <div class="callout-box">
+          <strong>Personalized vs. Non-Personalized Ads &amp; Consent:</strong>
+          Depending on your region (such as the EEA, UK, or Switzerland) and platform settings, you will be asked for your consent before personalized ads are shown (via Google’s User Messaging Platform / App Tracking Transparency on iOS). If you decline tracking or personalized advertising, AdMob serves <strong>non-personalized ads</strong> based on contextual information rather than behavioral profiling.
+        </div>
+        <p>You can manage or reset your advertising preferences at any time in your device settings:</p>
+        <ul>
+          <li><strong>Android:</strong> <em>Settings → Google → Ads → Delete advertising ID</em> or opt out of Ads Personalization.</li>
+          <li><strong>iOS:</strong> <em>Settings → Privacy &amp; Security → Tracking</em> and <em>Apple Advertising</em>.</li>
+        </ul>
+        <p>
+          For more information, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+        </p>
+
+        <h3>3.2 RevenueCat (In-App Purchases)</h3>
+        <p>
+          We use <strong>RevenueCat</strong> (provided by RevenueCat, Inc.) to validate in-app purchase receipts and manage entitlements (such as coin packs and the <em>Pro No-Ads Bundle</em>) across the Apple App Store and Google Play Store.
+        </p>
+        <p>When you browse the Coin Shop, make a purchase, or tap <strong>Restore Purchases</strong>:</p>
+        <ul>
+          <li>RevenueCat processes an <strong>anonymous app user identifier</strong> and purchase receipt/transaction metadata provided by Apple or Google.</li>
+          <li>All billing and payment details (credit cards, GCash, Maya, carrier billing, Apple Pay, Google Pay) are handled exclusively by the <strong>Apple App Store</strong> or <strong>Google Play Store</strong>. Neither <em>Anong Sagot?</em> nor RevenueCat receives your payment card or wallet credentials.</li>
+        </ul>
+        <p>
+          For more information, see <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat’s Privacy Policy</a>.
+        </p>
+
+        <h2 id="sharing">4. Viral Sharing &amp; Device Permissions</h2>
+        <p>
+          If you choose to share a spoiler-free riddle card (“Ask a Friend” or Victory Share), the App generates an image locally and invokes your device’s native share sheet. We do not access your contacts, messages, or social media accounts.
+        </p>
+
+        <h2 id="children">5. Children’s Privacy</h2>
+        <p>
+          <em>Anong Sagot?</em> is a general-audience word and cultural trivia game and is not directed specifically to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personally identifiable information from children.
+        </p>
+        <p>
+          If you are a parent or guardian and believe that your child has provided personal data through a third-party SDK integrated in the App, please contact us using the details below so we can assist promptly.
+        </p>
+
+        <h2 id="retention">6. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local Game Data:</strong> Remains on your device until you clear the App’s storage in your device settings or uninstall the App.</li>
+          <li><strong>Third-Party SDK Data:</strong> Retained in accordance with the privacy policies of Google AdMob and RevenueCat.</li>
+          <li><strong>In-App Purchase History:</strong> Managed by your Apple ID or Google account. You can restore eligible non-consumable purchases (<em>Pro No-Ads Bundle</em>) at any time using the <strong>Restore Purchases</strong> button in the Coin Shop or Settings.</li>
+        </ul>
+
+        <h2 id="changes">7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates, new features, or legal requirements. Any changes will be posted on this page with an updated “Last Updated” date.
+        </p>
+
+        <h2 id="contact">8. Contact Us</h2>
+        <p>
+          If you have questions, requests, or concerns about this Privacy Policy, please contact us:
+        </p>
+        <ul>
+          <li><strong>App Name:</strong> Anong Sagot?</li>
+          <li><strong>Developer:</strong> Anong Sagot Studio</li>
+          <li><strong>Email:</strong> <a href="mailto:support@anongsagot.app">support@anongsagot.app</a></li>
+          <li><strong>Terms of Service:</strong> <a href="terms.html">View Terms of Service</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html" class="brand">
+          <img src="assets/app_icon.png" alt="Anong Sagot app icon" class="brand-icon" />
+          <span>Anong Sagot?</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:support@anongsagot.app">Contact Support</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Anong Sagot? • All rights reserved.</span>
+        <span>Bundle ID: <code>com.anongsagot.app</code></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
